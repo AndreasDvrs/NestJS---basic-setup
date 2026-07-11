@@ -12,4 +12,8 @@ export class CatsService {
 	findAll(): Cat[] {
 		return this.cats;
 	}
+
+	findOne(id: string): Cat {
+		return this.cats[parseInt(id)];
+	}
 }
